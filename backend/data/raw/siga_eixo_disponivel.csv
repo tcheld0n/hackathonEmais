@@ -1,0 +1,472 @@
+nome,tipo,status,potencia_mw,rio,uf,lat,lon,sub_bacia
+A17PA118,UHE,Eixo Disponível,225.7,Paru,PA,-0.20553333333333335,-53.77432777777778,Xingu e Paru
+A1E9,UHE,Eixo Disponível,21.9,Verde,MT,-12.414894444444444,-56.05634722222222,Tapajos
+A26PA184,UHE,Eixo Disponível,140.5,Paru,PA,0.022727777777777777,-53.84780833333333,Xingu e Paru
+A29PA208,UHE,Eixo Disponível,186.3,Paru,PA,-0.06705833333333333,-53.85330833333334,Xingu e Paru
+A2E12,PCH,Eixo Disponível,17.04,Buriti e Córrego Água Quente,MT,-13.272130555555556,-58.60308055555556,Tapajos
+A2E14,PCH,Eixo Disponível,21.76,Buriti e Córrego Água Quente,MT,-13.095391666666668,-58.51804722222222,Tapajos
+A2E15,PCH,Eixo Disponível,13.2,Buriti e Córrego Água Quente,MT,-13.011288888888888,-58.47224722222222,Tapajos
+A2E16,PCH,Eixo Disponível,14.85,Rio Buriti,MT,-12.952597222222222,-58.433625,Tapajos
+A2E7,PCH,Eixo Disponível,6.47,das Balsas,MA,-8.622941666666668,-46.44190555555555,Parnaiba
+A2E9,PCH,Eixo Disponível,8.5,das Balsas,MA,-8.506097222222222,-46.26146388888889,Parnaiba
+A34PA250,UHE,Eixo Disponível,104.1,Paru,PA,0.10189444444444445,-53.82203888888889,Xingu e Paru
+A35PA008,UHE,Eixo Disponível,550.2,Paru,PA,-1.042913888888889,-53.16123611111111,Xingu e Paru
+A36PA060,UHE,Eixo Disponível,531.7,Paru,PA,-0.8622722222222222,-53.23206388888889,Xingu e Paru
+Abatiá (CI14),PCH,Eixo Disponível,5.16,Das Cinzas,PR,-23.28666666666667,-50.20583333333334,"Parana, Paranapanema, Amambai e outros"
+ABC,PCH,Eixo Disponível,12.4,Manuel Alves,TO,-11.851180555555555,-47.654583333333335,"Tocantins, entre os rios Parana e do Sono"
+Açaipé B,UHE,Eixo Disponível,831.1,Jari,PA/AP,-0.553888888888889,-52.669999999999995,Tapajos
+Açungui 2A,PCH,Eixo Disponível,5.1,Açungui,PR,-24.92027777777778,-49.475833333333334,Ribeira do Iguape
+Água Amarela,PCH,Eixo Disponível,6.7,Rio da Prata,GO,-18.57027777777778,-52.49305555555556,Paranaiba
+Água Branca,PCH,Eixo Disponível,5.3,da Prata,GO,-18.70611111111111,-52.38777777777778,Paranaiba
+Água Branca,PCH,Eixo Disponível,8.2,Prata,MT,-16.101666666666667,-54.976111111111116,Alto Paraguai
+Água da Onça,PCH,Eixo Disponível,5.1,Rio Pardo,SP,-22.848055555555554,-49.12277777777778,"Parana, Paranapanema, Amambai e outros"
+Água Enterrada,PCH,Eixo Disponível,14.5,Correntes,MS/MT,-17.5,-54.666666666666664,Alto Paraguai
+Água Espraiada,PCH,Eixo Disponível,7.4,Goio-Erê,PR,-23.96333333333333,-53.250277777777775,"Parana, Paranapanema, Amambai e outros"
+Água Limpa,PCH,Eixo Disponível,12.1,Piracanjuba,GO,-18.091880555555555,-48.879222222222225,Paranaiba
+Água Limpa II,PCH,Eixo Disponível,11.2,Corrente,GO,-19.02583333333333,-51.257777777777775,Paranaiba
+Água Nova,PCH,Eixo Disponível,7.4,Goio-Erê,PR,-24.023888888888887,-52.76861111111111,"Parana, Paranapanema, Amambai e outros"
+Água Vermelha,PCH,Eixo Disponível,23.7,Coxim,MS,-19.016666666666666,-54.333333333333336,Alto Paraguai
+Alberto Furtado,PCH,Eixo Disponível,5.37,Preto,MG/RJ,-22.078363888888887,-43.757825,Paraiba do Sul
+Aldeia Velha,UHE,Eixo Disponível,32.506,Preto,MG,-22.25346111111111,-44.34545555555556,Paraiba do Sul
+Aliança,PCH,Eixo Disponível,12.0,Itaguari,BA,-14.368055555555555,-45.11972222222222,Corrente e outros - Sao Francisco
+Alto Plano,PCH,Eixo Disponível,5.7,Manuel Alves,TO,-11.746066666666666,-47.12267222222222,"Tocantins, entre os rios Parana e do Sono"
+Alvorada,PCH,Eixo Disponível,8.2,Preto,GO,-18.551666666666666,-50.45888888888889,Paranaiba
+Alvorada,PCH,Eixo Disponível,12.0,Corrente,GO,-14.470946111111111,-46.455014722222224,"Tocantins, entre os rios Preto e Parana"
+AMB 108,UHE,Eixo Disponível,11.7,Amambaí,MS,-23.101666666666667,-54.30833333333333,"Parana, Paranapanema, Amambai e outros"
+AMB 145B,PCH,Eixo Disponível,13.8,Amambaí,MS,-23.039722222222224,-54.48166666666667,"Parana, Paranapanema, Amambai e outros"
+AMB 175C,PCH,Eixo Disponível,12.4,Amambaí,MS,-22.925555555555558,-54.6425,"Parana, Paranapanema, Amambai e outros"
+Anajanópolis,PCH,Eixo Disponível,5.7,Perdida,TO,-9.428883333333333,-47.14987222222222,"Tocantins, entre os rios Parana e do Sono"
+Andorinha,PCH,Eixo Disponível,13.8,Ponte de Pedra,MT,-13.431388888888888,-57.260555555555555,Tapajos
+Andorinha,PCH,Eixo Disponível,7.0,Paraopeba,MG,-18.86388888888889,-44.80833333333333,Paranaiba
+Angueretá,UHE,Eixo Disponível,53.9,Rio Paraopeba,MG,-19.163055555555555,-44.675555555555555,"Alto Sao Francisco, ate Tres Marias"
+Anhembi alto,PCH,Eixo Disponível,12.5,Tietê,SP,-22.821666666666665,-48.06916666666667,"Parana, Tiete e outros"
+Aparecida do Rio Claro Alta,UHE,Eixo Disponível,14.4,Claro,GO,-15.932777777777778,-51.32833333333333,Alto Araguaia e rio Claro
+Aperibé,PCH,Eixo Disponível,7.2,Rio Pomba,MG/RJ/SP,-21.63340472222222,-42.08322638888889,Paraiba do Sul
+Araci,PCH,Eixo Disponível,18.0,Rio Novo,MG,-21.51891388888889,-42.93613333333333,Paraiba do Sul
+Araguaia,UHE,Eixo Disponível,19.9,Claro,GO,-15.506944444444445,-51.65083333333333,Alto Araguaia e rio Claro
+Araguanã,UHE,Eixo Disponível,960.0,Araguaia,MA/PA/TO,-6.616198611111111,-48.64969388888889,Baixo Araguaia
+Areias,PCH,Eixo Disponível,7.5,Meia Ponte,GO,-17.111666666666668,-49.1175,Paranaiba
+Ariró,PCH,Eixo Disponível,14.0,Ariró,RJ/SP,-22.852555555555558,-44.35794444444445,Litoraneas do Rio de Janeiro
+Arraia Alta,PCH,Eixo Disponível,6.0,Perdida,TO,-9.456913888888888,-47.55207222222222,"Tocantins, entre os rios Parana e do Sono"
+Arraial,PCH,Eixo Disponível,5.4,Arraial,PR,-25.746944444444445,-48.92611111111111,"Cachoeira, Sao Joao e outros"
+Arraias,UHE,Eixo Disponível,70.0,Palma,TO,-12.450555555555555,-47.50694444444444,"Tocantins, entre os rios Preto e Parana"
+Arrieiros (Antiga B (eixo III)),PCH,Eixo Disponível,7.0,Ribeira,PR,-24.950222222222223,-49.57888055555556,Ribeira do Iguape
+Arrodeador,PCH,Eixo Disponível,14.0,Formoso,BA,-13.67542361111111,-44.57222777777778,Corrente e outros - Sao Francisco
+Arroio do Meio 30,UHE,Eixo Disponível,68.6,Taquari-Antas,RS,-29.403888888888886,-51.913333333333334,Taquari
+Ascurra,PCH,Eixo Disponível,11.5,Itajaí-Açu,SC,-26.98110694444444,-49.3729175,Itajai
+Ásia (Antiga A2E8),PCH,Eixo Disponível,7.1,das Balsas,MA,-8.573755555555556,-46.33268888888889,Parnaiba
+Astolfo Dutra,PCH,Eixo Disponível,6.0,Pomba,MG,-21.30801638888889,-42.836941111111116,Paraiba do Sul
+B10,PCH,Eixo Disponível,5.2,Perdido,MS,-21.455277777777777,-56.80722222222222,"Paraguai, Nabileque e outros"
+Baiana,PCH,Eixo Disponível,13.0,Itaguari,BA,-14.431666666666667,-45.171388888888885,Corrente e outros - Sao Francisco
+Baixo Verde II,PCH,Eixo Disponível,15.0,Verde,MS,-20.884444444444444,-52.361111111111114,"Parana, Verde , Peixe, e outros"
+Baliza,PCH,Eixo Disponível,6.2,Manuel Alves,TO,-11.813786111111112,-47.182674999999996,"Tocantins, entre os rios Parana e do Sono"
+Baltazar,PCH,Eixo Disponível,17.6,Pomba,RJ,-21.566666666666666,-42.15,Paraiba do Sul
+Bambu I,UHE,Eixo Disponível,84.0,Araguari,AP,0.9787455555555555,-51.70398083333334,Oiapoque e outros
+Bandeira,PCH,Eixo Disponível,7.8,Pilões,GO,-16.412777777777777,-50.69305555555555,Alto Araguaia e rio Claro
+Banharão,UHE,Eixo Disponível,67.0,Rio Pardo,SP,-20.66777777777778,-48.333333333333336,Grande
+Barra do Ariranha,PCH,Eixo Disponível,13.0,Taquari,MT,-17.983333333333334,-53.8,Alto Paraguai
+Barra do Galvão,PCH,Eixo Disponível,6.44,Fão,RS,-29.138791666666666,-52.44825833333333,Taquari
+Barra do Palma,UHE,Eixo Disponível,85.0,Palma,TO,-12.610277777777778,-47.80138888888889,"Tocantins, entre os rios Preto e Parana"
+Barra do Pomba,UHE,Eixo Disponível,70.0,Paraíba do Sul,RJ,-21.63813777777778,-41.997211666666665,Paraiba do Sul
+Barra do São Pedro,PCH,Eixo Disponível,5.4,Taquari,SP,-24.371666666666666,-48.25611111111111,Ribeira do Iguape
+Barra dos Caixões,PCH,Eixo Disponível,9.9,Jacuizinho,RS,-29.196944444444444,-53.072583333333334,Alto Jacui
+Barreiro,PCH,Eixo Disponível,24.1,Pardo,MS,-21.578611111111112,-53.01027777777778,"Parana, Verde , Peixe, e outros"
+Barreiro,PCH,Eixo Disponível,6.1,Curisevo,MT,-14.00514861111111,-53.84187111111111,Xingu e Paru
+Barretos,UHE,Eixo Disponível,46.5,Rio Pardo,SP,-20.460277777777776,-48.445277777777775,Grande
+Barrinha,PCH,Eixo Disponível,8.1,Piracanjuba,GO,-17.94161666666667,-48.84393888888889,Paranaiba
+Batatal,UHE,Eixo Disponível,40.65,Ribeira do Iguape,SP,-24.587777777777777,-48.283055555555556,Ribeira do Iguape
+Berimbau,UHE,Eixo Disponível,26.0,Rio Curuá,PA,-1.331388888888889,-55.177499999999995,Tapajos
+Biboca,UHE,Eixo Disponível,57.0,Rio Doce,MG,-20.0125,-42.709722222222226,Doce
+Boa Vista,PCH,Eixo Disponível,5.1,Mosquito,TO,-12.86821138888889,-46.36653555555556,"Tocantins, entre os rios Preto e Parana"
+Boa Vista I,PCH,Eixo Disponível,8.8,Verde,MG,-21.55,-45.516666666666666,Grande
+Boaventura,UHE,Eixo Disponível,32.1,Rio das Garças,MT,-15.855019444444444,-52.516511111111114,Alto Araguaia e rio Claro
+Bocaina,PCH,Eixo Disponível,14.0,Piratinga,MG,-15.405833333333334,-46.19444444444444,Urucuia - Sao Francisco
+Bom Jardim,PCH,Eixo Disponível,7.1,Tijuco,MG,-19.1975,-48.67027777777778,Paranaiba
+Bombas,PCH,Eixo Disponível,14.5,Abaeté,MG,-18.520833333333332,-45.80277777777778,Das Velhas - Sao Francisco
+Bonet,PCH,Eixo Disponível,5.2,Tamanduá,SC,-26.56861111111111,-50.59138888888889,"Parana, Iguacu"
+Bonito,PCH,Eixo Disponível,21.5,Macaé,RJ,-22.371744444444445,-42.31055555555555,Litoraneas do Rio de Janeiro
+Bonito,PCH,Eixo Disponível,9.9,Piratinga,MG,-15.30638888888889,-46.20944444444445,Urucuia - Sao Francisco
+Bonsucesso,PCH,Eixo Disponível,5.6,Palma,TO,-12.630491666666668,-46.683141666666664,"Tocantins, entre os rios Preto e Parana"
+Borges,PCH,Eixo Disponível,12.0,Caratinga,MG,-19.199166666666667,-41.67777777777778,Doce
+Brejão Jusante,PCH,Eixo Disponível,19.7,do Sono,TO,-10.10361111111111,-47.052499999999995,"Tocantins, entre os rios Parana e do Sono"
+Bugres,PCH,Eixo Disponível,18.6,Tijuco,MG,-18.91361111111111,-49.586111111111116,Paranaiba
+Buriti Queimado,UHE,Eixo Disponível,142.0,das Almas,GO,-14.838055555555556,-49.211111111111116,Alto Tocantins e rio Preto
+Buritis,PCH,Eixo Disponível,12.0,Itaguari,BA,-14.235,-44.86055555555556,Corrente e outros - Sao Francisco
+Buritizal,UHE,Eixo Disponível,42.8,Das Mortes,MT,-15.253958333333333,-53.853997222222226,"Araguaia, trecho da ilha Bananal"
+Cabaçal 2,PCH,Eixo Disponível,10.5,Cabaçal,MT,-15.27827777777778,-58.27472222222222,Alto Paraguai
+Cabeça de Boi,PCH,Eixo Disponível,10.0,Rio do Tanque,ES/MG,-19.432222222222222,-43.228611111111114,Doce
+Cabo Verde,PCH,Eixo Disponível,10.0,Do Peixe,MG,-21.556023055555556,-46.339824444444446,Grande
+Cachoeira,UHE,Eixo Disponível,39.0,Parnaíba,PI,-6.752777777777778,-43.081388888888895,Parnaiba
+Cachoeira Alegre,PCH,Eixo Disponível,7.5,Rio Casca,ES/MG,-20.621666666666666,-42.669999999999995,Doce
+Cachoeira da Ilha,PCH,Eixo Disponível,5.7,Farinha,MA,-6.993611111111111,-47.164722222222224,"Tocantins, entre os rios do Sono e Araguaia"
+Cachoeira da Usina,PCH,Eixo Disponível,6.0,Farinha,MA,-7.019758611111111,-47.040325277777775,"Tocantins, entre os rios do Sono e Araguaia"
+Cachoeira da Velha,UHE,Eixo Disponível,81.0,do Sono,TO,-10.241863055555555,-46.88400138888889,"Tocantins, entre os rios do Sono e Araguaia"
+Cachoeira do Barbosa,PCH,Eixo Disponível,7.412,Preto,MG/RJ,-22.151227777777777,-44.02583055555556,Paraiba do Sul
+Cachoeira do Gambá,PCH,Eixo Disponível,15.9,Tijuco,MG,-18.859444444444446,-49.73583333333333,Paranaiba
+Cachoeira do Prata,PCH,Eixo Disponível,24.7,da Prata,MG,-18.091925,-46.224000000000004,Paracatu e outros - Sao Francisco
+Cachoeira do Ronco,PCH,Eixo Disponível,6.63,Preto,MG/RJ,-22.179725,-44.10388888888889,Paraiba do Sul
+Cachoeira Grande,PCH,Eixo Disponível,12.2,Rio Cassiporé,AP,2.7333333333333334,-51.55,Oiapoque e outros
+Cachoeirinha,PCH,Eixo Disponível,5.1,Piracanjuba,GO,-17.557969444444446,-48.91825,Paranaiba
+Cachoeirinha,PCH,Eixo Disponível,5.5,São Félix e Santo Antônio,GO,-13.57626111111111,-47.81098333333333,"Tocantins, entre os rios Preto e Parana"
+Caipora,PCH,Eixo Disponível,11.7,Suaçuí Grande,MG,-18.330125,-42.57234166666667,Doce
+Cajueiro,PCH,Eixo Disponível,6.5,Paraíba,AL,-9.381716666666668,-36.21680555555556,Litoraneas de Pernambuco e Alagoas
+Caldas Alto,PCH,Eixo Disponível,12.0,Meia Ponte,GO,-16.889166666666664,-49.134166666666665,Paranaiba
+Caldeirão Jusante,PCH,Eixo Disponível,9.6,Claro,GO,-16.471666666666664,-50.978611111111114,Alto Araguaia e rio Claro
+Caldeirões,PCH,Eixo Disponível,10.0,Gualaxo do Sul,MG,-20.430793611111113,-43.19869222222222,Doce
+Cambuci,UHE,Eixo Disponível,50.0,Paraíba do Sul,RJ,-21.57466611111111,-41.86855611111111,Paraiba do Sul
+Campos do Jordão,PCH,Eixo Disponível,6.9,Sapucaí,MG,-22.67,-45.475,Grande
+Candoca I,PCH,Eixo Disponível,5.4,Jacaré Guaçu,SP,-21.843888888888888,-48.43444444444444,"Parana, Tiete e outros"
+Candoca II,PCH,Eixo Disponível,5.5,Jacaré Guaçu,SP,-21.851666666666667,-48.46944444444445,"Parana, Tiete e outros"
+Canoas,PCH,Eixo Disponível,19.3,Rio Abaeté,MG,-18.12638888888889,-45.471111111111114,Das Velhas - Sao Francisco
+Cantu 5,PCH,Eixo Disponível,11.9,Cantu,PR,-24.7425,-52.845,"Parana, Paranapanema, Amambai e outros"
+Capão Alto,PCH,Eixo Disponível,10.0,Vacas Gordas,SC,-28.020833333333332,-50.780277777777776,Pelotas
+Capim Puba,PCH,Eixo Disponível,10.0,Carinhanha,BA/MG,-14.433055555555555,-44.7,Corrente e outros - Sao Francisco
+Capoeira,PCH,Eixo Disponível,13.0,Rio Uru,GO,-15.73361111111111,-49.9,"Tocantins, entre os rios Preto e Parana"
+Carecuru,UHE,Eixo Disponível,240.2,Jari,PA/AP,-0.08305555555555555,-52.96027777777778,Tapajos
+Casado,PCH,Eixo Disponível,9.3,Claro,GO,-18.038808333333336,-51.655969444444445,Paranaiba
+Casimiro de Abreu,PCH,Eixo Disponível,27.28,Macaé,RJ,-22.3675,-42.25083333333333,Litoraneas do Rio de Janeiro
+Castanhão,PCH,Eixo Disponível,12.3,Jaguaribe,CE,-5.4939583333333335,-38.450269444444444,Jaguaribe
+Castelhano,UHE,Eixo Disponível,75.0,Parnaíba,PI,-5.742222222222222,-43.09138888888889,Parnaiba
+Cataguases,PCH,Eixo Disponível,10.5,Pomba,MG,-21.384999999999998,-42.72138888888889,Paraiba do Sul
+Caxuana II,PCH,Eixo Disponível,5.3,Claro,MG,-19.239444444444445,-47.79944444444444,Paranaiba
+Cedro,PCH,Eixo Disponível,18.6,Cravari,MT,-12.79111111111111,-57.882222222222225,Tapajos
+Cerrado,PCH,Eixo Disponível,13.1,Jaguariaíva,PR,-24.15888888888889,-49.65138888888889,"Parana, Paranapanema, Amambai e outros"
+Chacorão,UHE,Eixo Disponível,3336.0,Tapajós,AM/PA,-6.502222222222223,-58.31472222222222,Tapajos
+Chalé,PCH,Eixo Disponível,19.0,Paraíba do Sul,SP,-22.566666666666666,-44.913333333333334,Paraiba do Sul
+Chapada,PCH,Eixo Disponível,7.5,da Várzea,RS,-28.026666666666667,-53.050555555555555,"Uruguai, Varzea, Turvo e outros"
+Choro,UHE,Eixo Disponível,57.4,Rio Paraopeba,MG,-19.016666666666666,-44.73416666666667,"Alto Sao Francisco, ate Tres Marias"
+Cinta Larga,UHE,Eixo Disponível,193.7,do Sangue,MT,-10.963055555555554,-58.33166666666667,Tapajos
+Cipotânea,UHE,Eixo Disponível,7.5,Rio Xopotó,ES/MG,-20.911666666666665,-43.35944444444445,Doce
+Cocos,PCH,Eixo Disponível,10.0,Itaguari,BA,-14.2875,-44.95277777777778,Corrente e outros - Sao Francisco
+Coelho,PCH,Eixo Disponível,11.0,Cubatão e Quiriri,SC,-26.191388888888888,-49.07527777777778,"Cachoeira, Sao Joao e outros"
+Conquista,PCH,Eixo Disponível,14.0,Manuel Alves,TO,-11.786027777777777,-47.78919722222222,"Tocantins, entre os rios Parana e do Sono"
+Contas,PCH,Eixo Disponível,6.7,Manuel Alves,TO,-11.945908333333334,-47.399630555555554,"Tocantins, entre os rios Parana e do Sono"
+Coqueiro,PCH,Eixo Disponível,6.0,Suaçuí Grande,MG,-18.35,-42.62305555555555,Doce
+Cor 174,PCH,Eixo Disponível,24.0,Corumbá,GO,-17.193975000000002,-48.03306111111111,Paranaiba
+Cor 194,PCH,Eixo Disponível,21.7,Corumbá,GO,-17.071925,-47.978683333333336,Paranaiba
+Cor 207,PCH,Eixo Disponível,21.6,Corumbá,GO,-17.003866666666667,-47.916533333333334,Paranaiba
+Cor 232,PCH,Eixo Disponível,22.0,Corumbá,GO,-16.85610555555556,-47.888666666666666,Paranaiba
+Cordilheiras,PCH,Eixo Disponível,7.7,Verde ou Verdão,GO,-17.356941666666668,-51.07221944444445,Paranaiba
+Corgão,PCH,Eixo Disponível,15.0,Comemoração,RO,-12.1833775,-60.59040055555556,Madeira
+Corredeira do Jacaré,PCH,Eixo Disponível,11.5,Rio Casca,ES/MG,-20.34722222222222,-42.67444444444444,Doce
+Córrego Grande,PCH,Eixo Disponível,5.7,Jucuruçu do Sul,BA,-17.248611111111114,-39.77611111111111,"Sao mateus, Itanhem e outros"
+Costa,PCH,Eixo Disponível,18.9,Rio Piratinga,MG,-15.369722222222222,-46.19361111111111,Urucuia - Sao Francisco
+Couro de Porco,PCH,Eixo Disponível,22.9,Das Mortes,MT,-15.345105555555556,-53.65390277777777,"Araguaia, trecho da ilha Bananal"
+Couto Magalhães (Antiga Cachoeira Couto de Magalhães),UHE,Eixo Disponível,150.0,Araguaia,MT,-17.169719444444446,-53.13944166666666,Alto Araguaia e rio Claro
+Crenaque,UHE,Eixo Disponível,81.0,Rio Doce,MG,-19.219166666666666,-41.36888888888889,Doce
+Cruz Velha,PCH,Eixo Disponível,22.8,Tijuco,MG,-18.941855555555556,-49.16030833333333,Paranaiba
+D8,PCH,Eixo Disponível,7.2,Ribeirão do Iguape,PR,-24.90138888888889,-49.43083333333333,Ribeira do Iguape
+da Alice,PCH,Eixo Disponível,5.8,Alonzo ou do Peixe,PR,-24.22833333333333,-51.20861111111111,"Parana, Paranapanema, Amambai e outros"
+Da Serra,PCH,Eixo Disponível,5.8,São Félix e Santo Antônio,GO,-13.578458333333334,-47.84280555555556,"Tocantins, entre os rios Preto e Parana"
+Da Vertente,PCH,Eixo Disponível,10.8,Tijuco,MG,-19.09583333333333,-48.8525,Paranaiba
+Dário Meira,PCH,Eixo Disponível,8.2,de Contas,BA,-14.468,-39.950611111111115,Contas
+Derrubadas,PCH,Eixo Disponível,16.1,Turvo,RS,-27.271613888888886,-53.98867777777778,"Uruguai, Varzea, Turvo e outros"
+Dona Rita,PCH,Eixo Disponível,8.9,Alonzo ou do Peixe,PR,-24.411388888888887,-51.0325,"Parana, Paranapanema, Amambai e outros"
+Doresópolis,UHE,Eixo Disponível,60.0,Rio São Francisco,MG,-20.288333333333334,-45.955555555555556,"Alto Sao Francisco, ate Tres Marias"
+Encantado,UHE,Eixo Disponível,36.2,Taquari-Antas,RS,-29.21611111111111,-51.875,Taquari
+Encoberto,PCH,Eixo Disponível,8.0,Rio Piranga,ES/MG,-20.77027777777778,-43.19944444444444,Doce
+Eng. Faller,PCH,Eixo Disponível,5.1,Bom,PR,-23.861666666666668,-51.5925,"Parana, Paranapanema, Amambai e outros"
+Engenho,PCH,Eixo Disponível,12.2,Mearim,MA,-5.765555555555555,-45.59916666666667,"Pindare, Itapecuru, Mearim e outros"
+Entre Rios,PCH,Eixo Disponível,8.0,Coxim,MS,-19.378888888888888,-54.21333333333334,Alto Paraguai
+Erexim B,PCH,Eixo Disponível,7.65,Erexim,RS,-27.604444444444447,-52.776944444444446,"Uruguai, Chapeco,Passo Fundo e outros"
+Esmeril Alta,PCH,Eixo Disponível,14.2,Claro,GO,-16.401555555555554,-50.93909166666666,Alto Araguaia e rio Claro
+Esperança do Sul,PCH,Eixo Disponível,10.7,Turvo,RS,-27.35450555555556,-53.88845555555555,"Uruguai, Varzea, Turvo e outros"
+Estiva,PCH,Eixo Disponível,8.0,Pomba,MG,-21.483055555555556,-42.283055555555556,Paraiba do Sul
+Estreito,UHE,Eixo Disponível,86.0,Parnaíba,PI,-6.328055555555555,-42.85583333333334,Parnaiba
+F10,PCH,Eixo Disponível,6.3,Ribeirão do Iguape,PR,-24.907777777777778,-49.46527777777778,Ribeira do Iguape
+Fagundes,PCH,Eixo Disponível,5.4,do Cervo,MG,-21.166666666666668,-45.17916666666667,Grande
+Fazenda Caranda,UHE,Eixo Disponível,6.5,Coxim,MT,-19.283333333333335,-54.2,Alto Paraguai
+Fazenda Olaria,PCH,Eixo Disponível,5.95,Itacambiruçu,MG,-16.58222222222222,-42.85888888888889,Jequitinhonha
+Fazenda Sapê,PCH,Eixo Disponível,9.8,Palma,TO,-12.4745,-46.859072222222224,"Tocantins, entre os rios Preto e Parana"
+Fé Esperança,UHE,Eixo Disponível,71.7,Mucajaí,RR,2.895,-61.51166666666666,Negro
+Ferros,PCH,Eixo Disponível,16.6,Santo Antônio,MG,-19.2125,-43.044444444444444,Doce
+Ferrugem (Antiga A2E13),PCH,Eixo Disponível,16.57,das Balsas,MA,-7.845847222222222,-46.230180555555556,Parnaiba
+Figueirinha I,PCH,Eixo Disponível,13.5,Corrente Grande,MG,-18.948055555555555,-42.569722222222225,Doce
+Floresta,UHE,Eixo Disponível,37.79,Verde,GO,-18.185,-52.08583333333333,Paranaiba
+Formoso 560,PCH,Eixo Disponível,9.9,da Prata,MG,-17.86063888888889,-46.28601666666666,Paracatu e outros - Sao Francisco
+Foz do Apiacás,UHE,Eixo Disponível,275.0,Apiacás,MT,-9.206666666666665,-57.087500000000006,Tapajos
+Foz do Atalaia,UHE,Eixo Disponível,72.0,Paranã,GO,-13.44111111111111,-47.08888888888889,"Tocantins, entre os rios Preto e Parana"
+Foz do Ávila,PCH,Eixo Disponível,10.0,Comemoração,RO,-12.394623055555556,-60.46989972222222,Madeira
+Foz do Gameleira,PCH,Eixo Disponível,14.3,Rio das Balsas,TO,-10.951947222222222,-47.70415555555556,"Tocantins, entre os rios Parana e do Sono"
+Foz do Hercílio,PCH,Eixo Disponível,9.16,Itajaí-Açu,SC,-27.080480555555557,-49.48648888888889,Itajai
+Foz do Inhacorá,PCH,Eixo Disponível,7.37,Buricá e Inhacorá,RS,-27.70888888888889,-54.164722222222224,"Uruguai, Varzea, Turvo e outros"
+Foz do Itaguari,PCH,Eixo Disponível,12.5,Itaguari,BA,-14.278333333333334,-44.42222222222222,Corrente e outros - Sao Francisco
+Foz do Laje II,UHE,Eixo Disponível,36.0,Rio Veríssimo,GO,-17.9261,-48.12,Paranaiba
+Foz do Preto,PCH,Eixo Disponível,16.0,Rio Turvo,SP,-20.216666666666665,-49.53333333333333,Grande
+Foz dos Bois,UHE,Eixo Disponível,47.5,Rio dos Bois,GO,-18.21972222222222,-50.126111111111115,Paranaiba
+Frieira,PCH,Eixo Disponível,20.0,Rio Curuá,PA,-1.1847222222222222,-55.091944444444444,Tapajos
+Gabiru,PCH,Eixo Disponível,5.3,Sapucaí,MG,-22.530277777777776,-45.40416666666667,Grande
+Galheiro,PCH,Eixo Disponível,14.0,Itaguari,BA,-14.272777777777778,-44.49166666666667,Corrente e outros - Sao Francisco
+Galiléia,UHE,Eixo Disponível,238.0,Rio Doce,MG,-19.00861111111111,-41.562777777777775,Doce
+Galo Cinza,PCH,Eixo Disponível,6.5,Alonzo ou do Peixe,PR,-24.291666666666668,-51.10611111111111,"Parana, Paranapanema, Amambai e outros"
+Gameleira,PCH,Eixo Disponível,6.2,Suaçuí Grande,MG,-18.364005555555558,-42.549280555555555,Doce
+Garça,UHE,Eixo Disponível,24.9,Ponte de Pedra,MT,-13.166666666666666,-57.165,Tapajos
+Gaúcha do Norte,PCH,Eixo Disponível,11.1,Curisevo,MT,-13.221811944444445,-53.500478333333334,Xingu e Paru
+Gentio,PCH,Eixo Disponível,9.3,Abaeté,MG,-18.644444444444446,-45.8675,Das Velhas - Sao Francisco
+Girassol,PCH,Eixo Disponível,8.8,Rio Cupari,PA,-4.185277777777778,-55.22166666666667,Tapajos
+Goiatuba,PCH,Eixo Disponível,18.0,Meia Ponte,GO,-18.073333333333334,-49.49111111111111,Paranaiba
+Gonçalo,PCH,Eixo Disponível,9.4,Piratinga,MG,-15.5625,-46.20111111111111,Urucuia - Sao Francisco
+Grajaú,PCH,Eixo Disponível,11.4,Grajaú,MA,-5.838333333333333,-46.13305555555556,"Pindare, Itapecuru, Mearim e outros"
+Grotão,PCH,Eixo Disponível,5.2,Camisas,RS,-29.008055555555554,-50.24166666666667,Taquari
+Guaratuba,PCH,Eixo Disponível,9.2,Arraial,PR,-25.779166666666665,-48.86555555555556,"Cachoeira, Sao Joao e outros"
+Guariba,PCH,Eixo Disponível,10.5,Rio do Peixe,GO,-15.330277777777777,-49.305277777777775,"Tocantins, entre os rios Preto e Parana"
+Guarituba-R2,PCH,Eixo Disponível,6.15,Ribeira,PR,-25.054444444444446,-49.77305555555555,Ribeira do Iguape
+Heitoraí,PCH,Eixo Disponível,9.3,Rio Uru,GO,-15.651388888888889,-49.73416666666667,"Tocantins, entre os rios Preto e Parana"
+Horto,PCH,Eixo Disponível,9.0,Sapucaí,MG,-22.654444444444444,-45.47833333333333,Grande
+Ilha Três Quedas,UHE,Eixo Disponível,115.5,Aripuanã,AM/MT,-10.222342777777778,-59.457455833333334,Tapajos
+Iporanga II,UHE,Eixo Disponível,67.2,Ribeira do Iguape,SP,-24.621666666666666,-48.62166666666667,Ribeira do Iguape
+Ipueiras,UHE,Eixo Disponível,480.0,Tocantins,TO,-11.25,-48.45,"Tocantins, entre os rios Parana e do Sono"
+Israelândia,PCH,Eixo Disponível,11.6,Claro,GO,-16.31638888888889,-50.89527777777778,Alto Araguaia e rio Claro
+Itacaré,PCH,Eixo Disponível,14.0,Cupari,PA,-4.105926388888888,-55.32103444444445,Tapajos
+Itaguari,PCH,Eixo Disponível,6.5,Itaguari,BA,-14.558611111111112,-45.40277777777778,Corrente e outros - Sao Francisco
+Italva,PCH,Eixo Disponível,8.8,Muriaé,RJ,-21.298333333333336,-41.757222222222225,Paraiba do Sul
+Itambaracá (CA1),PCH,Eixo Disponível,8.62,Das Cinzas,PR,-22.96333333333333,-50.53444444444444,"Parana, Paranapanema, Amambai e outros"
+Itaperuna,PCH,Eixo Disponível,8.4,Muriaé,RJ,-21.234444444444446,-41.82916666666667,Paraiba do Sul
+Itararé II,PCH,Eixo Disponível,5.12,Itararé,PR/SP,-24.124503055555557,-49.35683888888889,"Parana, Paranapanema, Amambai e outros"
+J4,PCH,Eixo Disponível,13.4,Rio Acari,AM,-7.1288,-59.683,Madeira
+Jaboticabal,PCH,Eixo Disponível,6.9,Cupari,PA,-3.9230555555555555,-54.876666666666665,Tapajos
+Jacaré,PCH,Eixo Disponível,10.0,Meia Ponte,GO,-17.924344166666668,-49.461014722222224,Paranaiba
+Jacu,PCH,Eixo Disponível,10.2,Tijuco,MG,-19.051111111111112,-48.99527777777778,Paranaiba
+Jaquatirica,PCH,Eixo Disponível,13.8,Cubatão,PR,-25.802500000000002,-48.831944444444446,"Cachoeira, Sao Joao e outros"
+Jatobá,PCH,Eixo Disponível,9.8,Ribeirão Santa Cruz,MG,-16.530277777777776,-45.90888888888889,Urucuia - Sao Francisco
+Jatobá,UHE,Eixo Disponível,41.8,Das Mortes,MT,-15.290852777777777,-53.78785833333333,"Araguaia, trecho da ilha Bananal"
+Jaupaci,PCH,Eixo Disponível,13.0,Claro,GO,-16.17777777777778,-50.92805555555555,Alto Araguaia e rio Claro
+Jenipapo,UHE,Eixo Disponível,96.13,Jequitinhonha,MG,-16.628055555555555,-41.845555555555556,Jequitinhonha
+Jequitaí I,PCH,Eixo Disponível,8.25,Jequitaí,MG,-17.2675,-44.380833333333335,Alto Paraguai
+Jequitaí II,PCH,Eixo Disponível,12.4,Rio Jequitaí,MG,-17.24638888888889,-44.415277777777774,Alto Paraguai
+João Basso,PCH,Eixo Disponível,18.0,Ribeirão Ponte de Pedra,MT,-16.59611111111111,-54.77111111111111,Alto Paraguai
+Jorge Mikitchuk I,PCH,Eixo Disponível,10.7,Itacambiruçu,MG,-16.611111111111114,-42.92916666666667,Jequitinhonha
+JRN-117a (São Simão Alto),UHE,Eixo Disponível,3509.0,Juruena,AM/MT,-8.225972222222222,-58.32330555555556,Tapajos
+JRN-234b (Salto Augusto Baixo),UHE,Eixo Disponível,1461.0,Juruena,MT,-8.885083333333332,-58.55836111111111,Tapajos
+JRN-277 (Escondido),UHE,Eixo Disponível,1248.0,Juruena,AM/MT,-9.183138888888887,-58.66316666666666,Tapajos
+JRN-466 (Tucumã),UHE,Eixo Disponível,510.0,Juruena,MT,-10.524333333333335,-58.39427777777778,Tapajos
+JRN-530 (Erikpatsa),UHE,Eixo Disponível,415.0,Juruena,AM/MT,-11.03138888888889,-58.37763888888889,Tapajos
+JRN-577 (Fontanilhas),UHE,Eixo Disponível,225.0,Juruena,AM/MT,-11.340722222222222,-58.33441666666667,Tapajos
+JRN-720 (Enawenê-Nawê),UHE,Eixo Disponível,150.0,Juruena,AM/MT,-12.175277777777778,-58.82027777777778,Tapajos
+JUI-048 (Jacaré),UHE,Eixo Disponível,53.0,Juina,AM/MT,-12.904083333333334,-59.209,Tapajos
+Jurubeba,PCH,Eixo Disponível,5.5,Cupari,PA,-4.139722222222223,-55.26638888888889,Tapajos
+Jutuarama,UHE,Eixo Disponível,66.0,Maicuru,PA,-1.3311111111111111,-54.49472222222222,Xingu e Paru
+Kabiara,UHE,Eixo Disponível,241.2,do Sangue,MT,-11.342500000000001,-58.13444444444444,Tapajos
+Lagoa Alta,PCH,Eixo Disponível,6.0,Coxim,MS,-19.404166666666665,-54.301944444444445,Alto Paraguai
+Lagoão,PCH,Eixo Disponível,6.0,Jacuizinho,RS,-29.208694444444443,-53.093611111111116,Alto Jacui
+Lagoinha,UHE,Eixo Disponível,37.1,Rio Indaiá,MG,-18.964444444444442,-45.71,"Alto Sao Francisco, ate Tres Marias"
+Laguna,UHE,Eixo Disponível,36.0,Rio Maranhão,GO,-14.680555555555555,-48.82027777777778,Alto Tocantins e rio Preto
+Laranjal,PCH,Eixo Disponível,17.2,Tietê,SP,-22.980277777777776,-47.79944444444444,"Parana, Tiete e outros"
+Larguinha,PCH,Eixo Disponível,5.4,São Félix e Santo Antônio,GO,-13.598258333333334,-47.973369444444444,"Tocantins, entre os rios Preto e Parana"
+Luziânia,PCH,Eixo Disponível,8.5,Rio São Bartolomeu,GO,-16.25638888888889,-47.78777777777778,Paranaiba
+Macaúba Alta,UHE,Eixo Disponível,13.8,Claro,GO,-15.809722222222224,-51.49805555555556,Alto Araguaia e rio Claro
+Mafrás,PCH,Eixo Disponível,6.1,Itajaí do Norte ou Hercílio,SC,-27.028055555555554,-49.575,Itajai
+Magessi,UHE,Eixo Disponível,53.0,Rio Teles Pires,MT/PA,-13.57638888888889,-55.265,Tapajos
+Mainart,UHE,Eixo Disponível,8.0,Rio Gualaxo do Sul,MG,-20.474444444444444,-43.345555555555556,Doce
+Mairinck (CK16),PCH,Eixo Disponível,5.37,Das Cinzas,PR,-23.59361111111111,-50.084722222222226,"Parana, Paranapanema, Amambai e outros"
+Malta,PCH,Eixo Disponível,26.4,Paraíba,RJ,-21.59638888888889,-41.775277777777774,Paraiba do Sul
+Mambaí,PCH,Eixo Disponível,13.6,Rio Corrente,GO,-14.68686861111111,-46.29840222222222,"Tocantins, entre os rios Preto e Parana"
+Mambucaba,UHE,Eixo Disponível,44.955,Mambucaba,RJ,-22.864219444444444,-44.59901388888889,Paraiba do Sul
+Manacá,PCH,Eixo Disponível,5.1,Cupari,PA,-4.3886111111111115,-55.028055555555554,Tapajos
+Mangabeira,PCH,Eixo Disponível,6.0,Cupari,PA,-4.101944444444444,-55.300555555555555,Tapajos
+Mangabeira (Antiga Do Sal),PCH,Eixo Disponível,14.0,Maranhão,GO,-15.210819722222222,-48.02028416666666,Alto Tocantins e rio Preto
+Maranhão,UHE,Eixo Disponível,125.0,Maranhão,GO,-15.119711666666667,-48.62670833333333,Alto Tocantins e rio Preto
+Mareta,PCH,Eixo Disponível,7.0,Suaçuí Grande,MG,-18.37361111111111,-42.666666666666664,Doce
+Maria Bonita,PCH,Eixo Disponível,8.5,Rio Guandu,ES,-19.972777777777775,-41.027499999999996,Doce
+Marrecas,PCH,Eixo Disponível,5.15,Marrecas,PR,-24.863122222222223,-51.367272222222226,"Parana, Paranapanema, Amambai e outros"
+Martins Alto,PCH,Eixo Disponível,28.5,Uberabinha,MG,-18.811666666666667,-48.38666666666666,Paranaiba
+Matão,PCH,Eixo Disponível,5.5,da Areia,PR,-25.724444444444444,-51.223055555555554,"Parana, Iguacu"
+Matão,PCH,Eixo Disponível,9.0,Suaçuí Grande,MG,-18.372777777777777,-42.384166666666665,Doce
+Matrinxã,PCH,Eixo Disponível,7.5,Ribeirão Matrinxã,MT,-15.218755555555555,-53.765,"Araguaia, trecho da ilha Bananal"
+Membeca I,PCH,Eixo Disponível,5.5,Membeca,MT,-12.845086111111112,-57.38838055555556,Tapajos
+Membeca II,PCH,Eixo Disponível,6.7,Membeca,MT,-12.88705,-57.43610833333333,Tapajos
+Membeca IV,PCH,Eixo Disponível,6.6,Membeca,MT,-12.951366666666665,-57.497841666666666,Tapajos
+Mirador,UHE,Eixo Disponível,106.0,Tocantinzinho,GO,-14.297777777777778,-47.92472222222222,Alto Tocantins e rio Preto
+Mocotó,UHE,Eixo Disponível,95.0,Rio Maicuru,PA,-1.4858333333333333,-54.44361111111111,Xingu e Paru
+Mogno,PCH,Eixo Disponível,17.5,Cravari,MT,-12.647777777777778,-57.89805555555556,Tapajos
+Monte Cristo,PCH,Eixo Disponível,10.0,Pomba,MG,-21.366666666666667,-42.736111111111114,Paraiba do Sul
+Morcegos,PCH,Eixo Disponível,8.0,Itaguari,BA,-14.316732777777778,-45.02565805555555,Corrente e outros - Sao Francisco
+Morrinhos,PCH,Eixo Disponível,8.5,Rio do Sono,MG,-17.585277777777776,-45.76138888888889,Paracatu e outros - Sao Francisco
+Morro Alto,PCH,Eixo Disponível,14.7,Quebra Anzol,MG,-19.29416666666667,-46.74055555555556,Paranaiba
+Mosquito,PCH,Eixo Disponível,12.3,Tijuco,MG,-18.81527777777778,-49.81444444444444,Paranaiba
+Mundo Novo,PCH,Eixo Disponível,7.8,Manuel Alves,TO,-11.915441666666666,-47.527675,"Tocantins, entre os rios Parana e do Sono"
+Mundo Novo,PCH,Eixo Disponível,21.5,Jauru,MS,-18.723333333333333,-54.51555555555556,Alto Paraguai
+Mutamba,PCH,Eixo Disponível,9.6,Cupari,PA,-4.076111111111111,-55.05027777777777,Tapajos
+Natividade,UHE,Eixo Disponível,29.5,Manuel Alves,TO,-11.715549999999999,-48.11481944444444,"Tocantins, entre os rios Parana e do Sono"
+Normandes,PCH,Eixo Disponível,17.0,Rio Xopotó,ES/MG,-20.791944444444447,-43.12,Doce
+Noruega,UHE,Eixo Disponível,27.2,Rio São Francisco,MG,-19.898611111111112,-45.56527777777777,"Alto Sao Francisco, ate Tres Marias"
+Nova Aurora I,PCH,Eixo Disponível,27.0,Veríssimo,GO,-18.154999999999998,-48.27222222222222,Paranaiba
+Nova Roma,UHE,Eixo Disponível,49.79,Paranã,GO/TO,-13.601111111111111,-46.88861111111111,"Tocantins, entre os rios Preto e Parana"
+Paca Grande I,UHE,Eixo Disponível,45.5,Rio Paca Grande,RJ/SP,-22.874444444444446,-44.44638888888888,Litoraneas do Rio de Janeiro
+Paiçandu,UHE,Eixo Disponível,103.29,Ivaí,PR,-23.57961111111111,-52.29869444444444,"Parana, Paranapanema, Amambai e outros"
+Palmeira,PCH,Eixo Disponível,21.6,Rio Abaeté,MG,-18.36888888888889,-45.722500000000004,Das Velhas - Sao Francisco
+Palmital,PCH,Eixo Disponível,15.0,Ribeirão Ponte Grande,MG,-15.159722222222223,-46.38722222222222,Urucuia - Sao Francisco
+Palmito,PCH,Eixo Disponível,6.0,Arraial e São João,PR,-25.731111111111108,-48.94444444444444,"Cachoeira, Sao Joao e outros"
+Panorama,UHE,Eixo Disponível,54.0,José Pedro,MG,-19.80630888888889,-41.708378055555556,Doce
+Paraíso,PCH,Eixo Disponível,8.417,Gualaxo do Sul,MG,-20.391944444444444,-43.18944444444444,Doce
+Paraíso II,PCH,Eixo Disponível,9.0,Paraíso,MS,-19.036949444444446,-52.995242777777776,"Parana, Tiete e outros"
+Paranã,UHE,Eixo Disponível,90.0,Paranã,TO,-12.667777777777777,-47.812777777777775,"Tocantins, entre os rios Preto e Parana"
+Pardinho I,PCH,Eixo Disponível,7.03,Rio Pardinho,PR/SP,-25.01833333333333,-48.58888888888889,Ribeira do Iguape
+Parecis,UHE,Eixo Disponível,74.5,do Sangue,MT,-12.843611111111112,-57.37388888888889,Tapajos
+Paredão A,UHE,Eixo Disponível,199.3,Mucajaí,RR,2.9408333333333334,-61.58861111111111,Negro
+Paredão II,PCH,Eixo Disponível,12.0,Rio Veríssimo,GO,-17.87666666666667,-47.97361111111111,Paranaiba
+Paredão M1,UHE,Eixo Disponível,69.9,Mucajaí,RR,2.8955555555555557,-61.663888888888884,Negro
+Passa Três II,PCH,Eixo Disponível,17.41,Preto,GO,-13.702,-48.06251666666667,Alto Tocantins e rio Preto
+Passo Novo,PCH,Eixo Disponível,7.0,Rio Icamaquã,RS,-28.68166666666667,-55.565,"Uruguai, Ijui, piratinim e outros"
+Pedra Branca,PCH,Eixo Disponível,5.2,Braço Sul,MT/PA,-9.704722222222221,-54.75277777777778,Tapajos
+Pedra Branca,UHE,Eixo Disponível,320.0,São Francisco,BA/PE,-8.596815000000001,-39.5091775,"Sao Francisco, a jusante do Pajeu"
+Pedra Branca (CJ15),PCH,Eixo Disponível,5.1,Das Cinzas,PR,-23.37527777777778,-50.175,"Parana, Paranapanema, Amambai e outros"
+Pedras,PCH,Eixo Disponível,5.42,de Ondas,BA,-12.255138888888888,-45.29147222222222,Grande e outros - Sao Francisco
+Pedrinhas,PCH,Eixo Disponível,5.12,Tubarão,SC,-28.419800000000002,-49.1218,"Tubarao, Capivari e outros"
+Peixe,PCH,Eixo Disponível,16.4,da Prata,MG,-18.0054,-46.26475555555555,Paracatu e outros - Sao Francisco
+Peixe 1,UHE,Eixo Disponível,15.8,Do Peixe,SP,-21.632994166666666,-51.69168166666666,"Parana, Verde , Peixe, e outros"
+Peixe 3,PCH,Eixo Disponível,9.9,Do Peixe,SP,-21.742189722222225,-51.43801361111111,"Parana, Verde , Peixe, e outros"
+Peixe 4,PCH,Eixo Disponível,11.8,Do Peixe,SP,-21.745273611111113,-51.22492861111111,"Parana, Verde , Peixe, e outros"
+Peixe 5,PCH,Eixo Disponível,5.5,Do Peixe,SP,-21.888496944444444,-51.10278916666667,"Parana, Verde , Peixe, e outros"
+Peixe 6,UHE,Eixo Disponível,7.9,Do Peixe,SP,-21.957914444444445,-50.9082325,"Parana, Verde , Peixe, e outros"
+Peixe 8,UHE,Eixo Disponível,7.1,Do Peixe,SP,-22.061888055555556,-50.60536916666667,"Parana, Verde , Peixe, e outros"
+Peixe Bravo,UHE,Eixo Disponível,45.96,Rio Paraopeba,MG,-19.610277777777778,-44.524166666666666,"Alto Sao Francisco, ate Tres Marias"
+Penedo,PCH,Eixo Disponível,15.0,Rio Verde,MG,-21.606222222222225,-45.42628333333333,Grande e outros - Sao Francisco
+Peralta,PCH,Eixo Disponível,14.0,Coxim,MS,-19.116666666666667,-54.233333333333334,Alto Paraguai
+Petra-R2,PCH,Eixo Disponível,5.57,Ribeira,PR,-25.008055555555554,-49.651666666666664,Ribeira do Iguape
+Piau,PCH,Eixo Disponível,17.0,Suaçuí Grande,MG,-18.68861111111111,-41.79277777777778,Doce
+Pico do Gavião Alto,PCH,Eixo Disponível,9.0,Mambucaba,SP,-22.813019444444446,-44.58844444444445,Litoraneas do Rio de Janeiro
+Pilar,PCH,Eixo Disponível,6.0,Paraíba,AL,-9.564633333333335,-36.01193055555556,Litoraneas de Pernambuco e Alagoas
+Pilões,UHE,Eixo Disponível,60.65,Ribeira do Iguape,SP,-24.55388888888889,-48.42944444444444,Ribeira do Iguape
+Pimentel I,PCH,Eixo Disponível,7.99,Grande,RJ,-21.770977777777777,-41.94813055555555,Paraiba do Sul
+Pindaíba,PCH,Eixo Disponível,8.1,Rio Pindaíba,GO,-17.28888888888889,-50.783055555555556,Paranaiba
+Pinhalzinho,PCH,Eixo Disponível,9.0,da Várzea,RS,-28.120833333333334,-52.993611111111115,"Uruguai, Varzea, Turvo e outros"
+Piracanjuba eixo 1,PCH,Eixo Disponível,9.0,Buritis,GO,-14.308220277777778,-46.21181472222222,"Tocantins, entre os rios Preto e Parana"
+Piraçucê,PCH,Eixo Disponível,5.9,Piraçucê,RS,-27.883055555555558,-52.05722222222222,"Uruguai, Inhanduva, Peixe e outros"
+Pirambeira do Capivari,PCH,Eixo Disponível,5.98,Capivari,MG,-21.35,-44.8775,Grande
+Platina (CF9),PCH,Eixo Disponível,5.06,Das Cinzas,PR,-23.155277777777776,-50.22166666666667,"Parana, Paranapanema, Amambai e outros"
+Poção,PCH,Eixo Disponível,6.0,Palmeiras,TO,-11.760714166666666,-46.760909166666664,"Tocantins, entre os rios Preto e Parana"
+Pompéu,UHE,Eixo Disponível,209.1,Rio São Francisco,MG,-19.01527777777778,-45.10722222222223,"Alto Sao Francisco, ate Tres Marias"
+Pontal,PCH,Eixo Disponível,12.0,Meia Ponte,GO,-17.007118333333334,-49.07989861111111,Paranaiba
+Pontas,PCH,Eixo Disponível,15.9,Claro,GO,-18.16861388888889,-51.541069444444446,Paranaiba
+Ponte de Pedra,PCH,Eixo Disponível,24.6,Ponte de Pedra,MT,-13.581111111111111,-57.36388888888889,Tapajos
+Ponte do Souza,PCH,Eixo Disponível,5.28,Preto,MG/RJ,-22.255913888888887,-44.40542222222222,Paraiba do Sul
+Ponte Indaiá,UHE,Eixo Disponível,51.4,Rio Indaiá,MG,-18.683888888888887,-45.56861111111112,"Alto Sao Francisco, ate Tres Marias"
+Ponte Indaiá Jusante,PCH,Eixo Disponível,5.82,Rio Indaiá,MG,-18.661388888888887,-45.5475,"Alto Sao Francisco, ate Tres Marias"
+Ponte Nova,UHE,Eixo Disponível,73.0,do Sono,TO,-9.831111111111111,-47.88,"Tocantins, entre os rios Parana e do Sono"
+Porcos,PCH,Eixo Disponível,5.5,Santo Antônio,MG,-19.14613888888889,-43.343333333333334,Doce
+Porteiras,UHE,Eixo Disponível,86.0,Rio Maranhão,GO,-14.774444444444445,-48.723888888888894,Alto Tocantins e rio Preto
+Porto da Serra I,UHE,Eixo Disponível,54.0,Araguari,AP,1.087,-51.925,Oiapoque e outros
+Porto dos Índios,PCH,Eixo Disponível,8.65,Preto,MG/RJ,-22.07556111111111,-43.680213888888886,Paraiba do Sul
+Porto Velho,PCH,Eixo Disponível,19.55,Ribeirão do Iguape,PR,-24.680833333333336,-48.759166666666665,Ribeira do Iguape
+PPG-115 - Foz do Buriti,UHE,Eixo Disponível,68.0,Papagaio,AM/MT,-12.761480555555556,-58.39736111111111,Tapajos
+PPG-159 – Salto Utiariti,UHE,Eixo Disponível,76.0,Papagaio,AM/MT,-13.044833333333333,-58.28366666666666,Tapajos
+Prainha,UHE,Eixo Disponível,796.4,Aripuanã,AM,-7.228055555555556,-60.65222222222222,Madeira
+Prata,UHE,Eixo Disponível,12.4,Aporé,GO/MS,-18.85638888888889,-52.174166666666665,Paranaiba
+Prata,PCH,Eixo Disponível,5.2,Araguari,MG,-19.817777777777778,-47.24333333333333,Paranaiba
+Prata III,PCH,Eixo Disponível,19.24,Preto,GO,-13.81487777777778,-48.02367777777778,Alto Tocantins e rio Preto
+Precipício,PCH,Eixo Disponível,30.0,Rio Curuá,PA,-1.1458333333333333,-55.06944444444445,Tapajos
+Quati,PCH,Eixo Disponível,15.0,São João,PR,-25.811111111111114,-48.876666666666665,"Cachoeira, Sao Joao e outros"
+Quebra Anzol,PCH,Eixo Disponível,11.6,Quebra Anzol,MG,-19.368333333333332,-46.65416666666667,Paranaiba
+Quebra Dedo,PCH,Eixo Disponível,13.0,Suaçuí Grande,MG,-18.442846111111113,-42.032648333333334,Doce
+Quebra Remo,UHE,Eixo Disponível,267.8,Aripuanã,MT,-9.116850277777779,-59.38537888888889,Madeira
+Queixada,PCH,Eixo Disponível,8.9,Pilões,GO,-16.498055555555556,-50.626666666666665,Alto Araguaia e rio Claro
+Quenta Sol,PCH,Eixo Disponível,9.0,Rio Piracicaba,MG,-19.73222222222222,-42.973333333333336,Doce
+Quinquim,PCH,Eixo Disponível,15.4,Santo Antônio,MG,-19.24001638888889,-43.17799194444444,Doce
+Ranchinho II,PCH,Eixo Disponível,8.4,Corrente,GO,-18.91,-51.405833333333334,Paranaiba
+Resplendor,UHE,Eixo Disponível,144.0,Rio Doce,MG,-19.27583333333333,-41.27583333333333,Doce
+Retirinho,UHE,Eixo Disponível,7.25,São Francisco,GO,-18.54527777777778,-50.27027777777778,"Parana, Tiete e outros"
+Riacho Seco,UHE,Eixo Disponível,276.0,São Francisco,BA/PE,-8.788333333333334,-39.67777777777778,"Sao Francisco, a jusante do Pajeu"
+Rialcema,PCH,Eixo Disponível,12.0,Rio do Peixe,GO,-15.219722222222222,-49.50805555555556,"Tocantins, entre os rios Preto e Parana"
+Ribeiro Gonçalves,UHE,Eixo Disponível,174.0,Parnaíba,MA,-7.575,-45.32138888888889,Parnaiba
+Rio Claro,PCH,Eixo Disponível,21.0,Claro,MG,-19.223521388888887,-47.80683861111111,Paranaiba
+Rio dos Patos,PCH,Eixo Disponível,6.26,Rio dos Patos,SC,-27.09,-50.716944444444444,Canoas
+Rio Manso,PCH,Eixo Disponível,7.0,Lourenço Velho,MG,-22.37876111111111,-45.29965277777777,Grande
+Rio Maria (Antiga Paranatinga I),PCH,Eixo Disponível,22.0,Culuene,MT,-14.004722222222222,-53.33444444444444,Xingu e Paru
+Rio Quente,PCH,Eixo Disponível,7.8,Piracanjuba,GO,-17.818516666666667,-48.81698055555556,Paranaiba
+Rio Sono Baixo,UHE,Eixo Disponível,56.7,do Sono,TO,-9.503333333333334,-47.92722222222222,"Tocantins, entre os rios Parana e do Sono"
+Rocha Baixo,PCH,Eixo Disponível,9.0,Mearim,MA,-5.514166666666667,-45.275277777777774,"Pindare, Itapecuru, Mearim e outros"
+Rochedo II,PCH,Eixo Disponível,11.5,Meia Ponte,GO,-17.443055555555556,-49.22833333333333,Paranaiba
+Roda Grande I,PCH,Eixo Disponível,12.4,São Félix e Santo Antônio,GO,-13.5907,-47.87372222222222,"Tocantins, entre os rios Preto e Parana"
+Rodeio Bonito,PCH,Eixo Disponível,24.1,da Várzea,RS,-27.453888888888887,-53.161944444444444,"Uruguai, Varzea, Turvo e outros"
+Roncador,UHE,Eixo Disponível,134.0,do Sangue,MT,-12.26846638888889,-57.64467055555556,Tapajos
+Rondinha,PCH,Eixo Disponível,11.69,Ijuí,RS,-28.222258333333333,-54.600719444444444,"Uruguai, Ijui, piratinim e outros"
+Sacre 1,PCH,Eixo Disponível,30.0,Sacre,MT,-12.931505555555555,-58.27766666666667,Tapajos
+Salgado,PCH,Eixo Disponível,10.4,Palma,TO,-12.573364722222221,-46.74095472222222,"Tocantins, entre os rios Preto e Parana"
+Saltador Alto,UHE,Eixo Disponível,17.0,Meia Ponte,GO,-17.289444444444445,-49.183055555555555,Paranaiba
+Salto,PCH,Eixo Disponível,22.0,Piracanjuba,GO,-17.284166666666668,-48.202222222222225,Paranaiba
+Salto Ariranha II,UHE,Eixo Disponível,36.67,Ivaí,PR,-24.37436111111111,-51.44441666666666,"Parana, Paranapanema, Amambai e outros"
+Salto Barroso,PCH,Eixo Disponível,11.0,da Várzea,RS,-27.984722222222224,-53.04722222222222,"Uruguai, Varzea, Turvo e outros"
+Salto do Baú,PCH,Eixo Disponível,19.8,Tijuco,MG,-18.902777777777775,-49.66,Paranaiba
+Salto Paraíso,PCH,Eixo Disponível,8.0,Apiacás,MT,-9.960555555555555,-56.92333333333333,Tapajos
+SAN-020 (Tapires),UHE,Eixo Disponível,75.0,Sangue,AM/MT,-11.063555555555556,-58.252944444444445,Tapajos
+Sangradourozinho,PCH,Eixo Disponível,27.1,Das Mortes,MT,-15.265019444444444,-53.81844166666667,"Araguaia, trecho da ilha Bananal"
+Santa Amélia (LB22),PCH,Eixo Disponível,9.79,Laranjinha,PR,-23.193333333333335,-50.46277777777778,"Parana, Paranapanema, Amambai e outros"
+Santa Barbara,UHE,Eixo Disponível,48.5,dos Bois,GO,-18.127222222222223,-50.18694444444444,Paranaiba
+Santa Filomena,PCH,Eixo Disponível,8.0,Rio Manhuaçu,ES/MG,-19.971944444444443,-41.84166666666667,Doce
+Santa Isabel,UHE,Eixo Disponível,1080.0,Araguaia,PA/TO,-6.133333333333334,-48.333333333333336,Baixo Araguaia
+Santa Rita,PCH,Eixo Disponível,8.9,Rio Suaçuí Pequeno,ES/MG,-18.9279775,-42.09679027777778,Doce
+Santa Rita,PCH,Eixo Disponível,7.0,Jucu Braço Norte,ES,-20.36798888888889,-40.58566916666667,Doce
+Santa Rosa,UHE,Eixo Disponível,10.0,Rio Guandu,ES,-19.69361111111111,-41.03361111111111,Doce
+Santa Terezinha,PCH,Eixo Disponível,5.55,Bom,PR,-23.862222222222222,-51.52722222222222,"Parana, Paranapanema, Amambai e outros"
+Santiago,PCH,Eixo Disponível,25.57,Prata ou Tadarimana,MT,-16.71333333333333,-53.82611111111112,Alto Paraguai
+Santo Antônio,PCH,Eixo Disponível,7.0,Rio Santo Antônio,MG,-19.217,-43.266666666666666,Doce
+Santo Antônio da Licurioba,PCH,Eixo Disponível,11.5,Santo Antônio,BA,12.426344444444444,-41.41153055555555,"Jequirica, Paraguacu e outros"
+Santo Antônio do Porto,PCH,Eixo Disponível,15.8,Rio Suaçuí Pequeno,MG,-18.753888888888888,-42.16694444444444,Doce
+São Domingos,PCH,Eixo Disponível,10.0,Rio Santo Antônio,MG,-17.761944444444445,-45.713055555555556,Paracatu e outros - Sao Francisco
+São Domingos,PCH,Eixo Disponível,22.0,Coxim,MT,-18.855555555555558,-54.50194444444445,Alto Paraguai
+São Domingos,UHE,Eixo Disponível,50.0,Rio Paranã,TO/GO,-12.984444444444444,-47.723888888888894,"Tocantins, entre os rios Preto e Parana"
+São Gonçalo,PCH,Eixo Disponível,19.0,Abaeté,MG,-18.2,-45.64277777777778,Das Velhas - Sao Francisco
+São Gregório,PCH,Eixo Disponível,14.29,das Balsas,MA,-8.058508333333334,-46.27627222222222,Parnaiba
+São João,PCH,Eixo Disponível,9.6,Sorocaba,SP,-23.16472222222222,-47.7975,"Parana, Tiete e outros"
+São João do Ivaí IV,UHE,Eixo Disponível,46.55,Ivaí,PR,-23.92952777777778,-51.85819444444444,"Parana, Paranapanema, Amambai e outros"
+São Miguel,UHE,Eixo Disponível,64.5,Grande,MG,-21.22583333333333,-44.74777777777778,Grande
+São Pedro,PCH,Eixo Disponível,12.12,das Balsas,MA,-8.257183333333334,-46.263894444444446,Parnaiba
+São Sebastião,PCH,Eixo Disponível,23.9,Pardo,MS,-21.06861111111111,-53.18944444444444,"Parana, Verde , Peixe, e outros"
+São Xavier,PCH,Eixo Disponível,6.0,Jaguari,RS,-29.17666666666667,-54.33416666666667,Ibicui
+Serra,PCH,Eixo Disponível,6.6,Palma,TO,-12.664169444444445,-46.628816666666665,"Tocantins, entre os rios Preto e Parana"
+Serra Azul,UHE,Eixo Disponível,37.91,Verde,GO,-17.866388888888892,-52.328611111111115,Paranaiba
+Serra da Piedade,PCH,Eixo Disponível,6.0,Rio Piedade,PR,-24.91077222222222,-49.38855,Ribeira do Iguape
+Serra do Azeite,PCH,Eixo Disponível,13.5,Rio Manhuaçu,MG,-19.503611111111113,-41.65361111111111,Doce
+Serra do Divisor,PCH,Eixo Disponível,6.1,Rio Cana Brava,GO,-14.957558333333333,-46.77415833333333,"Tocantins, entre os rios Preto e Parana"
+Serra do Meio,PCH,Eixo Disponível,5.3,Ribeirão Ponte Grande,MG,-15.193055555555556,-46.3975,Urucuia - Sao Francisco
+Serra Grande,UHE,Eixo Disponível,9.0,Rio Verde,GO,-15.421111111111111,-48.564166666666665,"Tocantins, entre os rios Preto e Parana"
+Serrinha,PCH,Eixo Disponível,5.2,Rio do Peixe,MG,-21.879444444444445,-43.492222222222225,Paraiba do Sul
+Sete Cachoeiras,PCH,Eixo Disponível,16.5,Santo Antônio,MG,-19.22111111111111,-42.88505833333333,Doce
+Sete Moinhos,UHE,Eixo Disponível,11.0,Rio Piracicaba,MG,-19.976666666666667,-43.22166666666667,Doce
+Sete Quedas I,UHE,Eixo Disponível,5.2,Rio Iguatemi,MS,-23.866666666666667,-55.0,"Parana, Paranapanema, Amambai e outros"
+Sete Quedas II,UHE,Eixo Disponível,7.4,Rio Iguatemi,MS,-23.783333333333335,-54.833333333333336,"Parana, Paranapanema, Amambai e outros"
+Sibipiruna,PCH,Eixo Disponível,8.2,Cupari,PA,-4.050833333333333,-54.933055555555555,Tapajos
+Silveira I,PCH,Eixo Disponível,5.3,Silveira,SC,-28.599619444444443,-49.987947222222225,Pelotas
+Sororoca,PCH,Eixo Disponível,30.0,Rio Curuá,PA,-1.0252777777777777,-54.925555555555555,Tapajos
+Sossego,PCH,Eixo Disponível,6.1,Manuel Alves,TO,-11.873027777777779,-47.291511111111106,"Tocantins, entre os rios Parana e do Sono"
+SU-127,PCH,Eixo Disponível,5.75,Saué-Uiná ou Água Quente,MT,-12.923555555555556,-58.703500000000005,Tapajos
+SU-146,PCH,Eixo Disponível,5.9,Saué-Uiná ou Água Quente,MT,-13.024277777777778,-58.78680555555555,Tapajos
+SU-47,PCH,Eixo Disponível,8.8,Rio Saué-Uiná ou Água Quente,MT,-12.53736111111111,-58.53063888888889,Tapajos
+Suçuapara,PCH,Eixo Disponível,10.0,Itaguari,BA,-14.183272222222222,-44.67304722222222,Corrente e outros - Sao Francisco
+Suçuarana,PCH,Eixo Disponível,8.5,Itaguari,BA,-14.230277777777777,-44.61638888888889,Corrente e outros - Sao Francisco
+Sucuri,UHE,Eixo Disponível,38.0,Coxim,MT,-18.65,-54.61666666666667,Alto Paraguai
+Sumaúma,UHE,Eixo Disponível,458.2,Aripuanã,AM,-7.912222222222223,-60.196666666666665,Madeira
+Sumaúma,PCH,Eixo Disponível,34.0,Cupari,PA,-4.0975930555555555,-55.234645,Tapajos
+Taboa,PCH,Eixo Disponível,5.3,Piracanjuba,GO,-17.625055555555555,-48.90723888888889,Paranaiba
+Taboa,UHE,Eixo Disponível,98.0,Rio das Balsas,MA,-7.207777777777778,-45.46527777777778,Parnaiba
+Taboca,UHE,Eixo Disponível,35.8,Rio Indaiá,MG,-19.185,-45.805,"Alto Sao Francisco, ate Tres Marias"
+Talhado,PCH,Eixo Disponível,12.0,Rio Turvo,SP,-20.216666666666665,-49.53333333333333,Grande
+Taquara,UHE,Eixo Disponível,43.0,Rio Parnaíba,MA/PI,-9.1525,-45.91416666666667,Parnaiba
+Taquari,PCH,Eixo Disponível,24.0,Santa Bárbara,MG,-19.78111111111111,-43.103611111111114,Doce
+Taquari,PCH,Eixo Disponível,26.9,Ribeirão do Iguape,SP,-24.561666666666667,-48.178888888888885,Ribeira do Iguape
+Taquaril,PCH,Eixo Disponível,6.8,Preto,GO,-18.459621944444443,-50.61046944444445,Paranaiba
+Taquaruçu,PCH,Eixo Disponível,18.0,da Várzea,RS,-27.57472222222222,-53.1225,"Uruguai, Varzea, Turvo e outros"
+Tenente,PCH,Eixo Disponível,6.4,Ribeirão Jordão,MG,-18.5575,-48.111666666666665,Paranaiba
+Tiradentes,PCH,Eixo Disponível,6.3,Verde,MT,-13.6775,-58.00472222222222,Tapajos
+Torixoréu,UHE,Eixo Disponível,408.0,Rio Araguaia,GO/MT,-16.283611111111114,-52.62416666666667,Alto Araguaia e rio Claro
+Tracuá,PCH,Eixo Disponível,5.8,Rio Cassiporé,AP,2.6666666666666665,-51.6,Oiapoque e outros
+Trairão,PCH,Eixo Disponível,7.5,Itapacurá e Itapacurá-mirim,PA,-4.714263055555556,-55.838816111111115,Tapajos
+Trapiche,PCH,Eixo Disponível,9.0,Rio Calçoene,AP,2.4166666666666665,-51.0,Oiapoque e outros
+Três Barras (Antiga A2E10),PCH,Eixo Disponível,12.64,das Balsas,MA,-8.40493888888889,-46.26248888888889,Parnaiba
+Três Barras Jusante,PCH,Eixo Disponível,7.3,Rio Claro,GO,-16.632472222222223,-50.83685555555556,Alto Araguaia e rio Claro
+Três Passos,PCH,Eixo Disponível,7.6,Turvo,RS,-27.414666666666665,-53.87068055555556,"Uruguai, Varzea, Turvo e outros"
+Turvo,UHE,Eixo Disponível,10.0,Rio Turvo Limpo,ES/MG,-20.595555555555553,-42.99305555555556,Doce
+Turvo 18,PCH,Eixo Disponível,6.4,Turvo,RS,-27.303611111111113,-53.93555555555555,"Uruguai, Varzea, Turvo e outros"
+Ubatã,PCH,Eixo Disponível,11.65,Rio de Contas,BA,-14.217777777777778,-39.60638888888889,Contas
+União II Montante,UHE,Eixo Disponível,67.8,Ivaí,PR,-23.705083333333334,-52.10688888888889,"Parana, Paranapanema, Amambai e outros"
+Uruçuí,UHE,Eixo Disponível,134.0,Parnaíba,PI,-7.232222222222222,-44.56916666666667,Parnaiba
+Vale do Codó,PCH,Eixo Disponível,5.15,Jaguariaíva,PR,-24.342499999999998,-49.69027777777777,"Parana, Paranapanema, Amambai e outros"
+Varador,PCH,Eixo Disponível,14.0,Rio Cassiporé,AP,3.066666666666667,-51.3,Oiapoque e outros
+Varginha,PCH,Eixo Disponível,8.0,Claro,MG,-19.18268777777778,-47.808505277777776,Paranaiba
+Verde 04 Baixo,PCH,Eixo Disponível,10.5,Rio Verde,GO,-17.325277777777778,-50.68222222222222,Paranaiba
+Vereda,PCH,Eixo Disponível,16.0,Itaguari,BA,-14.1775,-44.75805555555556,Corrente e outros - Sao Francisco
+Vermelho,UHE,Eixo Disponível,58.9,do Sono,TO,-10.045,-47.3875,"Tocantins, entre os rios Parana e do Sono"
+Vila Rica,UHE,Eixo Disponível,39.1,Ivaí,PR,-23.92163888888889,-51.93011111111111,"Parana, Paranapanema, Amambai e outros"
+Viradouro,UHE,Eixo Disponível,63.0,Rio Pardo,SP,-20.767777777777777,-48.24611111111111,Grande
+Vitória das Missões,PCH,Eixo Disponível,17.16,Ijuí,RS,-28.316766666666666,-54.494147222222225,"Uruguai, Ijui, piratinim e outros"

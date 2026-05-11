@@ -1,0 +1,18 @@
+{
+  "capacidade_total_mw": 218338.0,
+  "renovavel_pct": 46.5,
+  "acrescimo_2024_mw": 19844.32,
+  "estados_alto_potencial_p7": 4,
+  "labels": {
+    "capacidade_total_mw": "Capacidade Renovável Instalada",
+    "renovavel_pct": "% Energia Renovável na Matriz",
+    "acrescimo_2024_mw": "Acréscimo de Capacidade em 2024",
+    "estados_alto_potencial_p7": "Estados com Alto Potencial P7"
+  },
+  "unidades": {
+    "capacidade_total_mw": "MW",
+    "renovavel_pct": "%",
+    "acrescimo_2024_mw": "MW",
+    "estados_alto_potencial_p7": "estados"
+  }
+}
